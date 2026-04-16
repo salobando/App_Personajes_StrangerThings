@@ -1,0 +1,195 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #0b0b0b;
+  color: white;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 30px;
+  background: #111;
+  align-items: center;
+}
+
+.title {
+  color: red;
+}
+
+.navBtn {
+  margin: 5px;
+  padding: 8px;
+  background: #222;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+/* BOTONES */
+.primaryBtn {
+  margin-top: 10px;
+  padding: 10px;
+  background: rgba(255, 0, 0, 0.897);
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.primaryBtn:hover {
+  background: darkred;
+}
+
+.deleteBtn {
+  background-color: #f44336;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+.editBtn {
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px;
+  cursor: pointer;
+}
+
+/* HOME */
+.center {
+  text-align: center;
+  padding-top: 20px;
+}
+
+.hero {
+  width: 900px;
+  height: 500px;
+  object-fit: cover;
+  transition: opacity 0.5s ease;
+}
+
+.text {
+  margin-top: 15px;
+  color: #ccc;
+}
+
+/* FORM */
+/* FORM CONTAINER */
+.form {
+  display: flex;
+  flex-direction: column;
+  width: 400px;
+  margin: 40px auto;
+  gap: 12px;
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+}
+
+/* INPUTS */
+.form input,
+.form textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 6px;
+  background: #2a2a2a;
+  color: white;
+  outline: none;
+}
+
+/* PLACEHOLDER */
+.form input::placeholder,
+.form textarea::placeholder {
+  color: #aaa;
+}
+
+/* FOCUS */
+.form input:focus,
+.form textarea:focus {
+  border: 1px solid red;
+}
+
+/* LIST */
+.grid {
+  padding: 20px 180px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr); /*4 columnas */
+  gap: 20px;
+  justify-items: center;
+}
+
+.card {
+  background: #1a1a1a;
+  width: 200px;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  text-align: center;
+}
+
+.cardImg {
+  width: 100%;
+  height: 200px;
+  object-fit: contain;   
+  object-position: center;
+  display: block;
+  margin: 0 auto;
+  background-color: #000; 
+}
+
+.cardButtons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+/* MODAL */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.8);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modalContent {
+  background: #222;
+  padding: 20px;
+  width: 300px;
+}
+
+/* */
+.formContainer {
+  display: flex;
+  align-items: center;   
+  justify-content: space-around;
+  gap: 20px;                
+  flex-wrap: wrap;          
+}
+
+/* Imágenes laterales */
+.formContainer img {
+  padding: 0 40px;
+  width: 250px;
+  height: 350px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.divorder {
+  display: flex;
+  padding: 0 150px;
+  justify-content: left;
+  gap: 10px;
+}
